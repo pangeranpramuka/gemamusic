@@ -24,11 +24,6 @@ Dengan Gema Music, Anda dapat mendengarkan musik favorit tanpa batas, mengaktifk
 
 ## ✨ Fitur Unggulan
 
-* 🚗 **Driver Mode (Mode Mengemudi)**:
-  * Antarmuka kontrol berukuran ekstra besar.
-  * Dukungan **Gestur Sentuh Layar Penuh** (Double tap untuk Play/Pause, Usap Kiri/Kanan untuk ganti lagu, Usap Atas untuk menyukai lagu).
-  * Umpan balik getaran (**Haptic Feedback**) & Opsi **Kunci Orientasi Lanskap**.
-
 * 🎚️ **Equalizer Audio Profesional**:
   * Kontrol *Bass Boost*, *Virtualizer*, *Output Gain*, dan *Preset Audio* lengkap berbasis Material 3.
 
